@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/6ocVOuW.jpg" width="60px" height="60px">
+<a href="https://att-inc.github.io/RoboTito/"><img src="https://i.imgur.com/6ocVOuW.jpg" width="135px" height="135px" alt="Spanish page"></a>
 
 # RoboTito
 Bot based on Discord API wrapper [discord.py](https://github.com/Rapptz/discordpy)
